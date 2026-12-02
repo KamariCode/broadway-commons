@@ -1293,3 +1293,13 @@ button:focus-visible {
     width: 92%;
   }
 }
+
+.gallery-heading {
+  margin: 35px auto 45px;
+  padding-inline: 20px;
+  text-align: center;
+  color: var(--heading-color);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 400;
+}
