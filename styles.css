@@ -1303,3 +1303,24 @@ button:focus-visible {
   font-size: clamp(45px, 6vw, 76px);
   font-weight: 400;
 }
+
+.gallery-heading {
+  position: static !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 auto 35px !important;
+  padding: 35px 20px 10px !important;
+  overflow: visible !important;
+  clip: auto !important;
+  clip-path: none !important;
+  white-space: normal !important;
+
+  color: #595554 !important;
+  background-color: #f3eee4;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.1;
+  text-align: center;
+}
