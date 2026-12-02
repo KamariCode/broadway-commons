@@ -3,206 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Broadway Commons</title>
-
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=photos-20261202">
+  <script src="script.js?v=photos-20261202" defer></script>
 </head>
-
 <body>
-
-  <header class="site-header">
-    <div class="header-container">
-
-      <a class="logo" href="index.html" aria-label="Return to the Broadway Commons homepage">
-  <img
-    src="images/broadway-commons-logo.jpg"
-    alt="Broadway Commons"
-  >
-</a>
-
-      <button
-        class="mobile-menu-button"
-        type="button"
-        aria-expanded="false"
-        aria-controls="main-navigation"
-      >
-        Menu
-      </button>
-
-      <nav id="main-navigation" class="main-navigation">
-        <a href="index.html" class="active">Home</a>
-        <a href="photo-gallery.html">Photo gallery</a>
-        <a href="faq.html">FAQ</a>
-
-        <div class="nav-dropdown">
-          <button
-            class="dropdown-button"
-            type="button"
-            aria-expanded="false"
-          >
-            Other Nonprofits
-          </button>
-
-          <div class="dropdown-menu">
-            <a
-              href="https://reachoutpregnancy.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Reach Out
-            </a>
-
-            <a
-              href="https://www.lscommunity.org/cr"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Celebrate Recovery
-            </a>
-
-            <a
-              href="https://www.lscommunity.org/localimpact"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Food Pantry
-            </a>
-          </div>
+<header class="site-header">
+  <div class="header-container">
+    <a class="logo" href="index.html" aria-label="Return to the Broadway Commons homepage"><img src="images/broadway-commons-logo.jpg" alt="Broadway Commons"></a>
+    <button class="mobile-menu-button" type="button" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+    <nav id="main-navigation" class="main-navigation" aria-label="Main navigation">
+      <a href="index.html" class="active" aria-current="page">Home</a>
+<a href="photo-gallery.html">Photo gallery</a>
+<a href="faq.html">FAQ</a>
+      <div class="nav-dropdown">
+        <button class="dropdown-button" type="button" aria-expanded="false" aria-controls="nonprofit-links">Other Nonprofits</button>
+        <div class="dropdown-menu" id="nonprofit-links">
+          <a href="https://reachoutpregnancy.com/" target="_blank" rel="noopener noreferrer">Reach Out</a>
+          <a href="https://www.lscommunity.org/cr" target="_blank" rel="noopener noreferrer">Celebrate Recovery</a>
+          <a href="https://www.lscommunity.org/localimpact" target="_blank" rel="noopener noreferrer">Food Pantry</a>
         </div>
-      </nav>
-
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Broadway Commons</h1>
+      <p>Welcome to Broadway Commons, the perfect venue for your next corporate meeting, dinner party, or wedding!</p>
     </div>
-  </header>
-
-  <main>
-
-    <section class="hero">
-      <div class="hero-content">
-        <h1>Broadway Commons</h1>
-
-        <p>
-          <p>
-  Welcome to Broadway Commons, the perfect venue for your next
-  corporate meeting, dinner party, or wedding!
-</p>
-        </p>
-      </div>
-    </section>
-
-    <section class="about">
-      <div class="section-container">
-        <h2>About Us</h2>
-
-       <div class="combined-statement">
-  <article>
-    <h3>Mission &amp; Vision Statement</h3>
-
-    <p>
-      The Broadway Commons Event Center’s mission is to cultivate
-      a beautiful, joyful space for families and organizations to
-      gather, celebrate milestones, and create lasting memories
-      rooted in a foundation of grace, while also providing a safe
-      space for those in need throughout the community.
-    </p>
-  </article>
-         </div>
-        </div>
-      </div>
   </section>
-
-    <section class="reservations">
-      <div class="section-container">
-        <h2>Reservations</h2>
-
-        <p>
-  Our spacious facility can comfortably seat up to 200 people,
-  with 150 people seated at tables, and can be configured to meet
-  your specific needs. And don’t forget to check out our inviting
-  front porch! You’ll love the historic charm of our building,
-  which was once a skating rink &mdash; the original floor is still
-  visible throughout. We would be thrilled to provide you with more
-  information, make a reservation, or schedule a tour of our space.
-</p>
-
-        <a class="page-button" href="https://lscommunity.churchcenter.com/people/forms/927843">
-  Link to reservation form
-</a>
+  <section class="about">
+    <div class="section-container">
+      <h2>About Us</h2>
+      <div class="combined-statement">
+        <article>
+          <h3>Mission &amp; Vision Statement</h3>
+          <p>The Broadway Commons Event Center’s mission is to cultivate a beautiful, joyful space for families and organizations to gather, celebrate milestones, and create lasting memories rooted in a foundation of grace, while also providing a safe space for those in need throughout the community.</p>
+        </article>
       </div>
-    </section>
-
-    <section class="photos">
-      <div class="section-container">
-
-        <!-- This heading is centered. -->
-        <h2>Photos</h2>
-
-        <div class="photo-grid">
-  <img
-    class="home-photo"
-    src="images/photo-1.jpg"
-    alt="Visitors gathering on the covered front porch"
-    loading="lazy"
-  >
-  <img
-    class="home-photo"
-    src="images/photo-2.jpg"
-    alt="Volunteers preparing items together"
-    loading="lazy"
-  >
-  <img
-    class="home-photo"
-    src="images/photo-3.jpg"
-    alt="Community event at Broadway Commons"
-    loading="lazy"
-  >
-  <img
-    class="home-photo"
-    src="images/photo-5.jpg"
-    alt="Tables arranged with balloon decorations"
-    loading="lazy"
-  >
-  <img
-    class="home-photo"
-    src="images/photo-7.jpg"
-    alt="Decorated welcome area and original wood flooring"
-    loading="lazy"
-  >
-</div>
-
-        <a class="page-button" href="photo-gallery.html">
-          See more in photo gallery
-        </a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-container">
-
-      <div class="footer-left">
-        <a class="facebook-icon" href="https://www.facebook.com/broadwaycommonsharrison/" aria-label="Facebook">
-          f
-        </a>
-
-        <p>Copyright © 2026 Broadway Commons</p>
-      </div>
-
-      <div class="footer-contact">
-        <h2>Contact Us Today</h2>
-
-        <address>
-          <span><a href="https://www.google.com/maps/place/803+E+Broadway+St,+Harrison,+OH+45030/@39.2612509,-84.8124154,17z/data=!3m1!4b1!4m6!3m5!1s0x88402db15f5c98f7:0x6daa635205a63a54!8m2!3d39.2612509!4d-84.8098405!16s%2Fg%2F11c25mgvrq?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D"> 
-            803 E Broadway St,
-Harrison, OH 45030<a></span>
-          <span>broadwaycommons@lscommunity.org</span>
-        </address>
-      </div>
-
     </div>
-  </footer>
-
+  </section>
+  <section class="reservations">
+    <div class="section-container">
+      <h2>Reservations</h2>
+      <p>Our spacious facility can comfortably seat up to 200 people, with 150 people seated at tables, and can be configured to meet your specific needs. And don’t forget to check out our inviting front porch! You’ll love the historic charm of our building, which was once a skating rink &mdash; the original floor is still visible throughout. We would be thrilled to provide you with more information, make a reservation, or schedule a tour of our space.</p>
+      <a class="page-button" href="https://lscommunity.churchcenter.com/people/forms/927843">Link to reservation form</a>
+    </div>
+  </section>
+  <section class="photos">
+    <div class="section-container">
+      <h2>Photos</h2>
+      <div class="photo-grid">
+        <img src="images/photo-1.jpg" alt="Visitors gathering on the covered front porch" width="1600" height="1200" loading="lazy" decoding="async" class="home-photo">
+<img src="images/photo-2.jpg" alt="Volunteers preparing items together around a table" width="1200" height="1600" loading="lazy" decoding="async" class="home-photo">
+<img src="images/photo-3.jpg" alt="Community event with guests seated at round tables" width="1600" height="1200" loading="lazy" decoding="async" class="home-photo">
+<img src="images/photo-5.jpg" alt="Tables set with white chairs and balloon decorations" width="1600" height="1200" loading="lazy" decoding="async" class="home-photo">
+<img src="images/photo-7.jpg" alt="Decorated welcome area with original wood flooring" width="1600" height="1200" loading="lazy" decoding="async" class="home-photo">
+      </div>
+      <a class="page-button" href="photo-gallery.html">See more in photo gallery</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <a class="facebook-icon" href="https://www.facebook.com/broadwaycommonsharrison/" aria-label="Facebook">f</a>
+      <p>Copyright © 2026 Broadway Commons</p>
+    </div>
+    <div class="footer-contact">
+      <h2>Contact Us Today</h2>
+      <address>
+        <span><a href="https://www.google.com/maps/search/?api=1&amp;query=803+E+Broadway+St,+Harrison,+OH+45030">803 E Broadway St,<br>Harrison, OH 45030</a></span>
+        <span>broadwaycommons@lscommunity.org</span>
+      </address>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
